@@ -12,4 +12,4 @@ _Exploring Trophy Hunting and Recreational Hunting Tourism: An Analysis from a B
 
 _Intellectual Structure and Thematic Evolution of Research on Astrotourism: A Semantic-Thematic Bibliometric Analysis_
 
-[Slides](https://github.com/jrcarob/Aciek/blob/main/2026/Caro-et-al_Astrotourism.pdf) and [video](https://github.com/jrcarob/Aciek/blob/main/2026/Astrotourism_Caro-Torres-Pérez.mp4)
+[Slides](https://github.com/jrcarob/Aciek/blob/main/2026/Caro-et-al_Astrotourism.pdf) and [video](https://github.com/jrcarob/Aciek/blob/main/2026/Astrotourism_Caro-Torres-Perez.mp4)
